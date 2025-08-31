@@ -1,0 +1,10 @@
+{"establishmentId": "12345678", "transactionAmount": 120.0, "authorizationDate": "2025-08-01T09:24:30.0"}
+{"establishmentId": "87654321", "transactionAmount": 130.0, "authorizationDate": "2025-08-01T10:24:30.0"}
+{"establishmentId": "11223344", "transactionAmount": 140.0, "authorizationDate": "2025-08-01T11:24:30.0"}
+{"establishmentId": "88776655", "transactionAmount": 150.0, "authorizationDate": "2025-08-01T12:24:30.0"}
+{"establishmentId": "12341234", "transactionAmount": 160.0, "authorizationDate": "2025-08-01T13:24:30.0"}
+{"establishmentId": "87658765", "transactionAmount": 170.0, "authorizationDate": "2025-08-01T14:24:30.0"}
+{"establishmentId": "11111111", "transactionAmount": 180.0, "authorizationDate": "2025-08-01T15:24:30.0"}
+{"establishmentId": "22222222", "transactionAmount": 190.0, "authorizationDate": "2025-08-01T16:24:30.0"}
+{"establishmentId": "33333333", "transactionAmount": 200.0, "authorizationDate": "2025-08-01T17:24:30.0"}
+{"establishmentId": "44444444", "transactionAmount": 210.0, "authorizationDate": "2025-08-01T18:24:30.0"}
